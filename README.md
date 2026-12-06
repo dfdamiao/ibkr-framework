@@ -1,5 +1,7 @@
 # ibkr-framework
 
+> **Not maintained.** This repository is no longer maintained (December 2026). The code stays available as-is for reference; issues and pull requests are not monitored.
+
 A lightweight **Interactive Brokers (TWS API)** trading framework, built
 directly on the official [`ibapi`](https://interactivebrokers.github.io/) client.
 It gives you a clean, synchronous-feeling layer over the raw asynchronous API:
